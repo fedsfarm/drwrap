@@ -1,0 +1,16 @@
+[Unit]
+Description=DaVinci Resolve ingest converter (auto-fix dropped media)
+Documentation=https://github.com/fedsfarm/drwrap
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+# pipx installs the command here. The AUR package rewrites this to /usr/bin.
+ExecStart=%h/.local/bin/drwrap daemon
+Restart=on-failure
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=graphical-session.target

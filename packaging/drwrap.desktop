@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=DaVinci Resolve (wrapped)
+GenericName=Video Editor
+Comment=DaVinci Resolve with automatic Linux media conversion
+Exec=drwrap
+Icon=davinci-resolve
+Terminal=false
+Categories=AudioVideo;Video;AudioVideoEditing;
+Keywords=video;editor;resolve;davinci;transcode;
+StartupWMClass=resolve

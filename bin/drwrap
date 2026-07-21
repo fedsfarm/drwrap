@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Run the wrapper from the repo without installing.
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export PYTHONPATH="$here${PYTHONPATH:+:$PYTHONPATH}"
+exec python3 -m drwrap "$@"
