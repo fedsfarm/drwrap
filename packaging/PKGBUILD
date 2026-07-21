@@ -16,7 +16,7 @@ optdepends=(
 makedepends=('python-build' 'python-installer' 'python-setuptools' 'python-wheel')
 install=drwrap.install
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('SKIP')  # replace with the release tarball checksum before publishing
+sha256sums=('8b27e6817454feaeb1a865c7ed56bf27549bcb4c7a2095a9ce537f08672b3177')
 
 build() {
   cd "$pkgname-$pkgver"

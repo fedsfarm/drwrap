@@ -18,6 +18,6 @@ pkgbase = drwrap
 	optdepends = libnotify: desktop notifications
 	optdepends = inotify-tools: lower-latency watch folder
 	source = drwrap-0.1.0.tar.gz::https://github.com/fedsfarm/drwrap/archive/refs/tags/v0.1.0.tar.gz
-	sha256sums = SKIP
+	sha256sums = 8b27e6817454feaeb1a865c7ed56bf27549bcb4c7a2095a9ce537f08672b3177
 
 pkgname = drwrap
