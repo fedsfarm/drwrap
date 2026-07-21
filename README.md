@@ -66,13 +66,15 @@ drwrap config           # init | show | path
 
 Officially supported and tested by me on Arch + Hyprland with Resolve Studio 21, but it should work on other setups
 
-| Feature | Hyprland | Other WMs/DEs |
-|---|---|---|
-| Heal clips after a native drop | ✅ Studio only | 🟡 |
-| Clipboard paste (`drwrap paste` / Ctrl+V) | ✅ | 🟡 |
-| Watch folder | ✅ | 🟡 |
-| Auto-import + timeline placement | ✅ Studio only ² | 🟡 |
-| Conversion progress notification | ✅ | 🟡 |
+| Feature                                   | Hyprland        | KDE Plasma (Wayland) | Other WMs/DEs |
+| ----------------------------------------- | --------------- | -------------------- | ------------- |
+| Heal clips after a native drop            | ✅ Studio only   | *✅ Studio only     | ❔            |
+| Clipboard paste (`drwrap paste` / Ctrl+V) | ✅               | *✅                 | ❔            |
+| Watch folder                              | ✅               | *✅                 | ❔            |
+| Auto-import + timeline placement          | ✅ Studio only ² | *✅ Studio only ²   | ❔            |
+| Conversion progress notification          | ✅               | *✅                 | ❔            |
+
+\* — reportedly
 
 On Free (no scripting API) converted files are staged in the ready folder
 for a manual drag into Resolve
