@@ -2,6 +2,8 @@
 
 [![license](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/fedsfarm/drwrap/blob/main/LICENSE) [![Matrix](https://img.shields.io/badge/Matrix-Join%20chat-green?logo=matrix&logoColor=white)](https://escape.feds.farm/#main:feds.farm) [![Donate](https://img.shields.io/badge/Donate-XMR%20%C2%B7%20BTC%20%C2%B7%20ETH-orange?logo=monero&logoColor=white&labelColor=555)](#donate)
 
+https://github.com/user-attachments/assets/7b20df1c-ca12-4555-9521-4c227bd6301a
+
 A wrapper for Davinci Resolve on Linux that fixes codec & clipboard issues and just works. Currently it:
 
 - Fixes broken drag 'n' drops
