@@ -1,8 +1,12 @@
 # DRwrap
 
-[![license](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/fedsfarm/drwrap/blob/main/LICENSE) [![Matrix](https://img.shields.io/badge/Matrix-Join%20chat-green?logo=matrix&logoColor=white)](https://escape.feds.farm/#main:feds.farm) [![Donate](https://img.shields.io/badge/Donate-XMR%20%C2%B7%20BTC%20%C2%B7%20ETH-orange?logo=monero&logoColor=white&labelColor=555)](#donate)
+[![license](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/fedsfarm/drwrap/blob/main/LICENSE) [![Donate](https://img.shields.io/badge/Donate-XMR%20%C2%B7%20BTC%20%C2%B7%20ETH-orange?logo=monero&logoColor=white&labelColor=555)](#donate)
 
 https://github.com/user-attachments/assets/7b20df1c-ca12-4555-9521-4c227bd6301a
+
+**Project status**
+
+Semi-maintained, check [feds.farm](https://feds.farm/) for more details
 
 A wrapper for Davinci Resolve on Linux that fixes codec & clipboard issues and just works. Currently it:
 
@@ -100,6 +104,6 @@ Append `?template=platform-test.md` (etc.) to the PR URL to preload one.
 #### ETH (ERC-20):
 `0xBD636eBD3a6b9F046930101657459E90DA370e81`
 
----
+## Contact
 
-Email [root@feds.farm](mailto:root@feds.farm) or DM [@root:feds.farm](https://escape.feds.farm/#@root:feds.farm) on Matrix if you want your donation to be visible
+Check [feds.farm](https://feds.farm/)
